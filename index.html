@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#1d4b43">
+<title>乙級工程測量｜80 題模擬測驗</title>
+<style>
+:root{color-scheme:light;--ink:#18332e;--muted:#64766f;--line:#dce5df;--paper:#fff;--bg:#f3f6f3;--green:#1d4b43;--green2:#e5f1eb;--amber:#fff3d8;--red:#a33b33;--shadow:0 10px 30px #18332e12}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#22332e;font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif;line-height:1.65}button{font:inherit;cursor:pointer}.wrap{width:min(1100px,calc(100% - 32px));margin:32px auto}.hero{display:flex;justify-content:space-between;align-items:center;gap:20px;margin-bottom:18px}.eyebrow{font-size:.84rem;color:var(--green);font-weight:800;letter-spacing:.08em}.hero h1{font-size:clamp(1.45rem,3vw,2.15rem);margin:2px 0}.hero p{color:var(--muted);margin:0}.source{font-size:.84rem;color:var(--muted);margin-top:8px}.source a{color:var(--green)}.card{background:var(--paper);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);padding:24px}.intro{max-width:760px}.intro h2{margin:0 0 8px;font-size:1.1rem}.intro ul{margin:8px 0 18px;padding-left:1.3rem;color:#50615b}.notice{background:var(--amber);padding:12px 14px;border-radius:12px;color:#64502b;font-size:.9rem;margin:16px 0}.primary,.secondary,.quiet{border:0;border-radius:11px;padding:11px 18px;font-weight:750}.primary{background:var(--green);color:white}.primary:hover{background:#286357}.secondary{background:#edf2ee;color:var(--green)}.quiet{background:transparent;color:var(--muted)}.primary:focus-visible,.secondary:focus-visible,.quiet:focus-visible,.choice:focus-visible,.jump:focus-visible{outline:3px solid #79a99a;outline-offset:2px}.hidden{display:none!important}.stats{position:sticky;top:0;z-index:10;display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:16px;padding:10px 0;background:var(--bg)}.pill{background:#edf3ef;color:var(--green);padding:7px 12px;border-radius:99px;font-weight:700;font-size:.9rem}.timer{margin-left:auto;font-variant-numeric:tabular-nums;font-size:1.25rem;font-weight:800;color:var(--green)}.end-button{border:0;border-radius:10px;padding:9px 14px;background:#f8e9e7;color:#913b33;font-weight:800}.end-button:hover{background:#f2d8d5}.layout{display:grid;grid-template-columns:minmax(0,1fr) 250px;gap:16px}.question-top{display:flex;justify-content:space-between;gap:12px;color:var(--muted);font-size:.9rem}.question h2{font-size:1.2rem;line-height:1.8;margin:14px 0 20px;white-space:pre-wrap}.choices{display:grid;gap:10px}.choice{display:flex;align-items:flex-start;gap:12px;text-align:left;border:1px solid var(--line);border-radius:12px;padding:13px 15px;background:white;color:inherit;line-height:1.7}.choice:hover{border-color:#8ab2a4;background:#f8fbf9}.choice.selected{border-color:var(--green);background:var(--green2)}.choice .letter{flex:0 0 27px;height:27px;border-radius:50%;display:grid;place-items:center;background:#edf2ef;color:var(--green);font-weight:800;font-family:"Times New Roman",serif}.choice.selected .letter{background:var(--green);color:white}.qcontrols{display:flex;justify-content:space-between;gap:8px;margin-top:22px}.qcontrols div{display:flex;gap:8px}.side h3{font-size:1rem;margin:0 0 12px}.side p{font-size:.88rem;color:var(--muted);margin:0 0 12px}.jumpgrid{display:grid;grid-template-columns:repeat(5,1fr);gap:7px}.jump{border:1px solid var(--line);border-radius:8px;background:white;padding:7px 0;color:#43544e;font-family:"Times New Roman",serif}.jump.done{background:#e5f1eb;border-color:#bad5c9}.jump.current{outline:2px solid var(--green);outline-offset:1px}.side .secondary{width:100%;margin-top:15px}.result h2{margin:0}.score{font-size:2rem;color:var(--green);font-weight:850;margin:10px 0}.review{margin-top:24px;display:grid;gap:12px}.review-item{border:1px solid var(--line);border-radius:12px;padding:14px}.review-item.ok{border-left:5px solid #458b67}.review-item.bad{border-left:5px solid #bd6259}.review-item h3{font-size:1rem;margin:0 0 6px}.review-item p{margin:4px 0}.correct-text{color:#26734d}.wrong-text{color:var(--red)}footer{text-align:center;color:#7b8984;font-size:.82rem;margin:22px 0 8px}
+@media(max-width:780px){.wrap{margin:18px auto}.hero{align-items:flex-start;flex-direction:column}.layout{grid-template-columns:1fr}.side{order:-1}.jumpgrid{grid-template-columns:repeat(10,1fr)}.side p{display:none}.side .secondary{width:auto;margin-top:10px}.card{padding:18px}.timer{margin-left:0}}
+@media(max-width:470px){.jumpgrid{grid-template-columns:repeat(8,1fr)}.qcontrols{flex-wrap:wrap}.qcontrols>div{width:100%;justify-content:space-between}.qcontrols button{flex:1}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <div><div class="eyebrow">職能測驗練習</div><h1>乙級測量｜工程測量</h1><p>04202 學科隨機模擬測驗</p><div class="source">題庫來源：勞動部技能檢定中心 042022A11（公告日期：民國 115 年 12 月 1 日）・<a href="042022A11.pdf">開啟原始題庫 PDF</a></div></div>
+  </header>
+
+  <section id="welcome" class="card intro">
+    <h2>每回 80 題</h2>
+    <ul><li>隨機抽出 60 題單選、20 題複選。</li><li>作答時間 100 分鐘；單選每題 1 分，複選每題 2 分，滿分 100 分。</li><li>複選題須完全答對才計分。交卷後可查看答案與作答結果。</li><li>題庫可在本機使用，無須連線。</li></ul>
+    <div class="notice"><strong>版本說明：</strong>本測驗使用目前取得的官方 A11 版題庫。A10 舊版檔案也已保存於題庫資料夾；官方公開下載區未提供可確認為民國 110–114 年逐年版本的完整檔案，因此不將 A11 標成 110–114 年題庫。</div>
+    <button id="start" class="primary">開始 80 題測驗</button>
+  </section>
+
+  <section id="exam" class="hidden">
+    <div class="stats"><span id="progress" class="pill">第 1 / 80 題</span><span id="answered" class="pill">已答 0 題</span><span class="timer" id="timer">100:00</span><button id="submitTop" class="end-button">立即結束並交卷</button></div>
+    <div class="layout">
+      <main id="questionCard" class="card question"></main>
+      <aside class="card side"><h3>題目導覽</h3><p>綠色代表已作答，點題號可快速跳題。</p><div id="jumpgrid" class="jumpgrid"></div><button id="submit" class="secondary">立即結束並交卷</button></aside>
+    </div>
+  </section>
+
+  <section id="result" class="card result hidden"></section>
+  <footer>離線網頁測驗｜題庫版本 A11</footer>
+</div>
+<script src="questions.js"></script>
+<script>
+(() => {
+  const bank = window.QUESTION_BANK || [];
+  const $ = id => document.getElementById(id);
+  const state = {items:[], answers:[], index:0, left:6000, interval:null, submitted:false};
+  const shuffle = list => { const a=[...list]; for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];} return a; };
+  const sorted = set => [...set].sort((a,b)=>a-b);
+  function start(){
+    const one=shuffle(bank.filter(q=>q.type==='single'));
+    const multi=shuffle(bank.filter(q=>q.type==='multiple'));
+    if(one.length<60||multi.length<20){alert('題庫題數不足，無法組成 80 題測驗。');return;}
+    state.items=shuffle([...one.slice(0,60),...multi.slice(0,20)]);
+    state.answers=state.items.map(()=>new Set());state.index=0;state.left=6000;state.submitted=false;
+    $('welcome').classList.add('hidden');$('result').classList.add('hidden');$('exam').classList.remove('hidden');
+    render();tick();clearInterval(state.interval);state.interval=setInterval(tick,1000);
+  }
+  function tick(){
+    const m=String(Math.floor(state.left/60)).padStart(2,'0'),s=String(state.left%60).padStart(2,'0');$('timer').textContent=`${m}:${s}`;
+    $('timer').style.color=state.left<=300?'#a33b33':'';
+    if(state.left<=0){submit(true);return;}state.left--;
+  }
+  function render(){
+    const q=state.items[state.index], selected=state.answers[state.index];
+    $('progress').textContent=`第 ${state.index+1} / 80 題`;
+    $('answered').textContent=`已答 ${state.answers.filter(a=>a.size).length} 題`;
+    const c=$('questionCard');
+    c.innerHTML=`<div class="question-top"><span>${escapeHtml(q.section)}</span><span>${q.type==='multiple'?'複選題（選擇所有正確答案）':'單選題'}</span></div><h2>${escapeHtml(q.prompt)}</h2><div class="choices">${q.options.map((o,i)=>`<button class="choice ${selected.has(i)?'selected':''}" data-choice="${i}" aria-pressed="${selected.has(i)}"><span class="letter">${String.fromCharCode(65+i)}</span><span>${escapeHtml(o)}</span></button>`).join('')}</div><div class="qcontrols"><div><button id="prev" class="secondary" ${state.index===0?'disabled':''}>上一題</button><button id="next" class="primary">${state.index===79?'最後一題':'下一題'}</button></div><button id="clear" class="quiet">清除此題答案</button></div>`;
+    c.querySelectorAll('[data-choice]').forEach(btn=>btn.addEventListener('click',()=>choose(Number(btn.dataset.choice))));
+    $('prev').addEventListener('click',()=>move(-1));$('next').addEventListener('click',()=>move(1));$('clear').addEventListener('click',()=>{state.answers[state.index].clear();render();});
+    $('jumpgrid').innerHTML=state.items.map((_,i)=>`<button class="jump ${state.answers[i].size?'done':''} ${i===state.index?'current':''}" data-jump="${i}" aria-label="第 ${i+1} 題">${i+1}</button>`).join('');
+    $('jumpgrid').querySelectorAll('[data-jump]').forEach(b=>b.addEventListener('click',()=>{state.index=Number(b.dataset.jump);render();}));
+  }
+  function choose(i){const q=state.items[state.index],set=state.answers[state.index];if(q.type==='single'){set.clear();set.add(i);}else{set.has(i)?set.delete(i):set.add(i);}render();}
+  function move(d){state.index=Math.max(0,Math.min(79,state.index+d));render();}
+  function same(a,b){return a.length===b.length&&a.every((v,i)=>v===b[i]);}
+  function submit(timeout=false){
+    if(state.submitted)return;const blank=state.answers.filter(a=>a.size===0).length;
+    if(!timeout&&blank&&!confirm(`還有 ${blank} 題未作答，確定交卷？`))return;
+    state.submitted=true;clearInterval(state.interval);
+    let points=0,correct=0;
+    state.items.forEach((q,i)=>{if(same(sorted(state.answers[i]),sorted(q.answer))){correct++;points+=q.type==='single'?1:2;}});
+    $('exam').classList.add('hidden');const r=$('result');r.classList.remove('hidden');
+    r.innerHTML=`<div class="eyebrow">${timeout?'時間到，測驗已自動交卷':'測驗完成'}</div><h2>作答結果</h2><div class="score">${points} <span style="font-size:1rem">／ 100 分</span></div><p>完全答對 ${correct} / 80 題；未作答 ${blank} 題。</p><button id="again" class="primary">再測一次（重新抽題）</button><div class="review"><h2>逐題檢討</h2>${state.items.map((q,i)=>{const ok=same(sorted(state.answers[i]),sorted(q.answer));const your=state.answers[i].size?sorted(state.answers[i]).map(n=>String.fromCharCode(65+n)).join('、'):'未作答';const answer=sorted(q.answer).map(n=>String.fromCharCode(65+n)).join('、');return `<article class="review-item ${ok?'ok':'bad'}"><h3>${i+1}. ${escapeHtml(q.prompt)}</h3><p class="${ok?'correct-text':'wrong-text'}">${ok?'答對':'答錯'}｜你的答案：${your}｜正確答案：${answer}</p><p>${q.options.map((o,n)=>`${String.fromCharCode(65+n)}. ${escapeHtml(o)}`).join('<br>')}</p></article>`;}).join('')}</div>`;
+    $('again').addEventListener('click',start);window.scrollTo({top:0,behavior:'smooth'});
+  }
+  function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+  $('start').addEventListener('click',start);$('submit').addEventListener('click',()=>submit(false));$('submitTop').addEventListener('click',()=>submit(false));
+})();
+</script>
+</body>
+</html>
+
